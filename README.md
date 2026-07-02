@@ -30,7 +30,7 @@
 
 ## 💡 为什么选择 EiRouter？
 
-* **🤖 模型全覆盖：** 完美支持 DeepSeek-R1/V3、OpenAI (GPT-4o/o1/o3-mini)、Claude 3.5 Sonnet、Gemini 等全球顶级模型。
+* **🤖 模型全覆盖：** GPT、Claude 等新模型首日同步上线等全球顶级模型。
 * **⚡ 纯正原生通道：** 承诺 100% 官方原装通道，**绝无任何外接蒸馏、掺假或降智行为**，原生倍率，透明计费。
 * **🔌 完美兼容客户端：** 标准 OpenAI API 格式，无缝接入 Cursor、NextChat、LobeChat、Cline、Subtitle 360 等主流极客工具。
 * **🚀 专线直连：** 国内免翻墙直连架构，超低延迟，高并发稳定输出。
